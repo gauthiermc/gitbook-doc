@@ -6,7 +6,7 @@ This release note is made for people.
 
 {% stepper %}
 {% step %}
-## E
+## B
 
 E
 {% endstep %}
