@@ -4,6 +4,8 @@ icon: user-nurse-hair
 
 # Import md
 
+{% include "../.gitbook/includes/accroche-rn.md" %}
+
 ## Objectifs du Projet
 
 ### Objectifs principaux
