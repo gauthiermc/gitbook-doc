@@ -2,6 +2,8 @@
 
 To use \{{space.vars.Product\_name\}}, do the following:
 
+<mark style="background-color:blue;">**Specific to v2**</mark>
+
 * Have XXX
 * Do XXX
 * Check XXX

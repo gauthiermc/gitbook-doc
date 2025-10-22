@@ -25,3 +25,4 @@
     * [Support](tests-gauthier/platform-documentation/go-further/support/README.md)
       * [Create a ticket](tests-gauthier/platform-documentation/go-further/support/create-a-ticket.md)
 * [Import md](tests-gauthier/import-md.md)
+* [Specific to v2](tests-gauthier/specific-to-v2.md)
